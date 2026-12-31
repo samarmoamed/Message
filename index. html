@@ -1,0 +1,24 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>رسالة كل شهر</title>
+<style>
+body{margin:0;background:linear-gradient(160deg,#fdf1f3,#f7dbe2);font-family:'Noto Naskh Arabic',serif;color:#4a2a33}
+.w{max-width:560px;margin:0 auto;padding:40px 18px 60px;text-align:center}
+h1{color:#8c3a52;font-size:28px;margin:8px 0 4px}
+.s{color:#8a6a73;font-size:15px;margin:0 0 22px}
+.c{background:#fff;border-radius:18px;padding:20px;margin-bottom:14px;box-shadow:0 6px 20px rgba(140,58,82,.1);text-align:right}
+.l{background:rgba(255,255,255,.55);border:1px dashed #e6c3cd;box-shadow:none;text-align:center;color:#a98791}
+.n{color:#b57a8b;font-size:13px;margin-bottom:6px}
+.t{font-size:18px;line-height:2;white-space:pre-wrap}
+.b{float:left;background:#f7dfe4;color:#8c3a52;font-size:12px;padding:2px 9px;border-radius:14px}
+.p{position:fixed;top:-20px;width:8px;height:11px;background:#e79bb0;border-radius:60%;opacity:.5;animation:f linear infinite}
+@keyframes f{to{transform:translateY(110vh) rotate(300deg)}}
+</style>
+<div class="w"><div style="font-size:26px;color:#8c3a52">♡</div><h1>رسالة كل شهر</h1><p class="s">كل شهر بيفتح لوحده — استنى اللي جاي ♥</p><div id="x"></div><p class="s" style="margin-top:22px">لحسن</p></div>
+<script>
+var S=new Date(2027,0,1),M=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"],
+T=["اكتبي رسالة يناير هنا.","اكتبي رسالة فبراير هنا.","اكتبي رسالة مارس هنا.","اكتبي رسالة أبريل هنا.","اكتبي رسالة مايو هنا.","اكتبي رسالة يونيو هنا.","اكتبي رسالة يوليو هنا.","اكتبي رسالة أغسطس هنا.","اكتبي رسالة سبتمبر هنا.","اكتبي رسالة أكتوبر هنا.","اكتبي رسالة نوفمبر هنا.","اكتبي رسالة ديسمبر هنا."],
+d=new Date(),i=(d.getFullYear()-S.getFullYear())*12+d.getMonth()-S.getMonth();i=i<0?0:i>11?11:i;
+for(var k=0;k<12;k++){var e=document.createElement("div");
+e.className="c"+(k>i?" l":"");e.innerHTML='<div class="n">'+M[k]+'</div>'+(k>i?'<div>🔒 بتفتح في '+M[k]+'</div>':(k==i?'<span class="b">شهرك ده</span>':'')+'<div class="t"></div>');
+if(k<=i)e.querySelector(".t").textContent=T[k];document.getElementById("x").appendChild(e);}
+for(var p=0;p<10;p++){var q=document.createElement("div");q.className="p";q.style.left=Math.random()*100+"vw";q.style.animationDuration=7+Math.random()*8+"s";q.style.animationDelay=-Math.random()*10+"s";document.body.appendChild(q);}
+</script>
